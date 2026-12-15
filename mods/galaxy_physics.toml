@@ -47,7 +47,7 @@ version = "0.1.1"
 published = "2026-12-15"
 game = "26.3"
 file = "GalaxyProLine-HorizonPlayerDollPhysics.V0.1.1.hmod"
-sha256 = "d34353058454b21d33d4c2130a84d6784360238f56b6b1780f9330bddc0e1453"
+sha256 = "f9348ab4a5df4464da1b4fbe2510ae2d4ac6130bc49246ccb81c7eb96060ca7d"
 changelog = """
 Fixes four problems reported against 0.1.0:
 
