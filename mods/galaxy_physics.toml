@@ -7,8 +7,10 @@ description = """Galaxy Physics gives Horizon the ragdoll physics it never had: 
 **What it does**
 
 - A dying player leaves a ragdoll. The body, the armour it wore and the items in both hands come with it.
+- The armour is the real one: dyed leather keeps its colour, another mod's armour and an elytra are drawn as they are, and a resource pack applies to all of it.
 - The server owns the simulation and broadcasts snapshots, so every player in the world sees the same body move.
 - Ragdolls collide with the world - blocks, and water and lava, which have their own density and drag - and come to rest instead of sinking through the floor.
+- A ragdoll's limbs stay together: it cannot come apart, not even under a block resting on it.
 - A ragdoll can be grabbed and dragged with the right mouse button (bare hand only; holding something in the main hand disables it). The server can switch the interaction off.
 - Ragdolls stay until they are removed; nothing cleans them up on its own.
 
@@ -39,6 +41,21 @@ source = "https://github.com/zrwlUP/Galaxy_Pro_Line-Horizon_PlayerDoll_Physics"
 icon = "icons/galaxy_physics.png"
 categories = ["game-mechanics", "utility"]
 tags = ["ragdoll", "physics", "player", "death", "native", "visual"]
+
+[[versions]]
+version = "0.1.1"
+published = "2026-12-15"
+game = "26.3"
+file = "GalaxyProLine-HorizonPlayerDollPhysics.V0.1.1.hmod"
+sha256 = "d34353058454b21d33d4c2130a84d6784360238f56b6b1780f9330bddc0e1453"
+changelog = """
+Fixes four problems reported against 0.1.0:
+
+* Limbs could come apart - a block resting on the ragdoll pushed a limb away and it was pulled back only slowly. The joints now hold the limbs together outright once the error passes half a block, so a ragdoll cannot come apart.
+* The armour was drawn from a guessed material name, so dyed leather showed up white, an elytra did not show at all, another mod's armour did not show (or showed as the vanilla piece), and a resource pack changed nothing. The server now sends each item's data with the body and the client draws the real item: vanilla armour keeps its shape and takes its dye colour, other mods' armour and an elytra are drawn as the item they are, and resource packs apply.
+* The ragdoll had an invisible hitbox around it - the anchor entity kept a villager-sized box on the client, so players were pushed by an empty corpse. The box is now shrunk to nothing on the client as well.
+* Held items were rebuilt from their item id, which dropped their colour, their name and another mod's data.
+"""
 
 [[versions]]
 version = "0.1.0"
