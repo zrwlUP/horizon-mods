@@ -47,7 +47,7 @@ version = "0.1.2"
 published = "2026-12-16"
 game = "26.3"
 file = "GalaxyProLine-HorizonPlayerDollPhysics.V0.1.2.hmod"
-sha256 = "e07fa4bc3945d293a74e900f5fa0c4fb5fb71475a935a76e20db2405aa225d42"
+sha256 = "d0635dc2d697c61fb72a9c160c1f08aeeae64f9b935c49eb3af9adc181865185"
 changelog = """
 Fixes the armour of 0.1.1, which was drawn from a guessed material name:
 
