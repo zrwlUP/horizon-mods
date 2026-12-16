@@ -43,6 +43,22 @@ categories = ["game-mechanics", "utility"]
 tags = ["ragdoll", "physics", "player", "death", "native", "visual"]
 
 [[versions]]
+version = "0.1.2"
+published = "2026-12-16"
+game = "26.3"
+file = "GalaxyProLine-HorizonPlayerDollPhysics.V0.1.2.hmod"
+sha256 = "e07fa4bc3945d293a74e900f5fa0c4fb5fb71475a935a76e20db2405aa225d42"
+changelog = """
+Fixes the armour of 0.1.1, which was drawn from a guessed material name:
+
+* Every piece of armour is now drawn from its own equipment texture, so the shape is right again: vanilla armour keeps the shape vanilla gives it and takes its dye colour, another mod's armour uses that mod's own texture, and a resource pack applies to all of it.
+* An elytra is drawn as wings on the back instead of as the item icon.
+* A player's cape is drawn on the body, and the elytra takes the cape's texture, the way the game itself draws it.
+* The skin customisation options are followed: the layers the player turned off (outer layer, sleeves, trousers, hat) stay off on the body, and an item is held in the arm the player chose as the main hand.
+* The hitbox change of 0.1.1 is rolled back: the anchor entity keeps the vanilla villager-sized box again. Shrinking it made the body disappear from most angles, which was worse than the problem it solved.
+"""
+
+[[versions]]
 version = "0.1.1"
 published = "2026-12-15"
 game = "26.3"
